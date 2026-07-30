@@ -1,43 +1,39 @@
-# Astro Starter Kit: Minimal
+# 🌿 Sương Hàn Yoga & Meditation
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Chào mừng đến với mã nguồn giao diện (Frontend) của dự án **Sương Hàn Peaceful**. Đây là nền tảng website thuộc hệ sinh thái chăm sóc Thân - Tâm - Trí toàn diện. Trang web được thiết kế với giao diện mộc mạc, tĩnh lặng nhằm mang lại cảm giác "tỉnh thức" và bình yên cho người dùng ngay từ những điểm chạm đầu tiên.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 🚀 Công Nghệ Sử Dụng (Tech Stack)
 
-## 🚀 Project Structure
+Dự án được xây dựng với mục tiêu tối ưu hóa tốc độ tải trang, chuẩn SEO (Mobile-First) và định hướng sẵn sàng tích hợp kiến trúc Headless CMS:
 
-Inside of your Astro project, you'll see the following folders and files:
+*   **Framework Cốt Lõi:** [Astro](https://astro.build/)
+*   **Ngôn Ngữ & UI:** React (JSX)
+*   **Định Dạng Giao Diện:** Tailwind CSS
+*   **Nền Tảng Triển Khai:** Cloudflare Pages
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## 🌟 Cấu Trúc Giao Diện Hiện Tại
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+*   **Booking Widget (Thanh Đặt Lịch):** Điều hướng trực tiếp đến các dịch vụ chủ lực bao gồm Lớp Luyện Thở, Thiền Chuông Chữa Lành và Workshop GPS Hạnh Phúc.
+*   **Trải Nghiệm Trị Liệu:** Khu vực làm nổi bật 3 trụ cột dịch vụ mang tính chuyển hóa nội tâm, đi kèm thông điệp chữa lành sâu sắc.
+*   **Không Gian Sống Tỉnh Thức:** Cấu trúc layout dành riêng cho mảng tư vấn, bài trí nội thất mộc và decor không gian thiền định.
+*   **Responsive Design:** Tương thích và hiển thị mượt mà trên mọi kích thước màn hình thiết bị.
+## Lệnh lấy dự án 
+git clone https://github.com/annguyen1008/suong-han-yoga.git
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## 💻 Hướng Dẫn Khởi Chạy (Local Development)
 
-Any static assets, like images, can be placed in the `public/` directory.
+Yêu cầu môi trường: Node.js (phiên bản LTS). Để chạy dự án này trên môi trường local, vui lòng thực hiện các lệnh sau trong Terminal:
 
-## 🧞 Commands
+**1. Cài đặt các gói thư viện (Dependencies):**
 
-All commands are run from the root of the project, from a terminal:
+```bash
+npm install
+**2. Khởi chạy máy chủ thử nghiệm (Development Server):**
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+```bash
+npm run dev
+Trang web sẽ được phục vụ tại địa chỉ http://localhost:4321.
+**3. Đóng gói dự án (Build for Production):**
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```bash
+npm run build
